@@ -3,18 +3,14 @@ En este sección se explican las estructuras de datos desarrollas para la implem
 
 ##  
 
-## Cola
-
-En el presente proyecto se implementó de la manera tal que se crea una cola de *Socket* clientes que se conectan al *ServerSocket* para el manejo de los mismo. Con el fin de dar un óptimo manejo de los datos enviados y que no se cree una sobrecarga.
-
 ##  
 
 ## Linked List
 
-Esta estructura de datos se utilizó para almacenar las palabras que  se encuentran en un archivo txt mediante una función de lectura de  archivos, y de esta forma al recorrerla para poder verificar si la  escritura de la palabra esta correcta (DictionaryLinkedList).Además se  utilizó para almacenar las palabras generadas cada turno por los  jugadores (PlayedWordsList).
+Esta estrucutura de datos de utilizó para almacenar los datos del dataset y para mantener las peliculas que se deben de estar mostrando en pantalla, se llena apartir de la funcions de lectura de CSv parser. 
 
 ##  
 
 ## Circular Linked List
 
-Se utilizó una implementación de circular linked list para el  almacenamiento de los jugadores, ya que brinda ventajas para el manejo  de turnos teniendo en cuenta que el juego seguira el mismo orden de  jugadores hasta la culminación de este.
+Se utilizó una implementación de circular linked list para el  almacenamiento de las sub ventanas, ya que brinda ventajas para el manejo  de memoria teniendo en cuenta que la aplicacion seguira el mismo orden de  ventanas hasta la culminación del data set, así se podrá recorrer de mejor manera.
